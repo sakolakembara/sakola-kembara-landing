@@ -59,6 +59,13 @@ Decisions and the first local slice of the new public site (`cf/web/`, Astro on 
 - [`cloudflare/admin-sistem.md`](cloudflare/admin-sistem.md) — The Sistem group of the new admin, super_admin only: Aktivitas (the audit log over a cursor with no count, the filters, the allow-list of what a row may show, the label coverage and the query plans behind migration 0007) and Pengaturan (the admin list, the edit form as one `PUT` with `If-Match`, the areas of an editor, the last super_admin shown in the screen), what is ported from the legacy page and what is not, the mock, and what is not verified.
 - [`cloudflare/first-super-admin.md`](cloudflare/first-super-admin.md) — The owner's runbook for the first super_admin of an empty D1 (local, staging, production) with no public sign-up and no password in chat, the repo or the shell history: `pnpm first-admin` (hidden prompt, hash made locally with the Worker's own function, a real database only with `--remote` and its name typed back), what it refuses, recovery, and what was and was not tested. Also the rule behind it: "the last super_admin" is the last one who can sign in (SAKEM-087).
 
+### 7. `agents/` — How agent skills work in this repo
+Configuration read by the Matt Pocock skills plugin (`/setup-matt-pocock-skills` wrote it; edit it by hand).
+
+- [`agents/issue-tracker.md`](agents/issue-tracker.md) — Tickets are GitHub issues in this repo (moved from Saung on 2026-12-06, old ones keep `SAKEM-NNN` in the title): the shape of an issue, the labels, the commit and PR references, and the `gh` commands the skills use.
+- [`agents/triage-labels.md`](agents/triage-labels.md) — The triage state labels `/triage` applies.
+- [`agents/domain.md`](agents/domain.md) — Where `GLOSSARY.md` and ADRs live and how agents read them.
+
 ## How to use this folder
 
 - **Before writing code that affects public pages**, scan `context/` and [`DESIGN.md`](../DESIGN.md). If your change would shift tone, or visuals beyond what `DESIGN.md` describes, it needs a ticket and product sign-off first.

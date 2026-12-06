@@ -27,11 +27,11 @@ The **Next.js app in the repository root** (`app/`, `components/`, `lib/`, `driz
 
 ## How we work
 
-1. **Ticket first.** Every change has a `SAKEM-NNN` ticket in Saung (project "Sakola Kembara"), created before the code. Tickets are not stored in this repo. Ask a maintainer for access.
-2. **Branch from `main`:** `feat/<topic>`, `fix/<topic>`, `docs/<topic>`. Put the ticket in every commit, `type(scope): summary (SAKEM-NNN)`, and in the PR's "Ticket" field.
+1. **Ticket first.** Every change has a [GitHub issue](https://github.com/sakolakembara/sakola-kembara-landing/issues) in this repo, created before the code. Tickets older than 2026-12-06 were moved from Saung and keep their `SAKEM-NNN` id in the title. The shape of an issue and its labels: [`docs/agents/issue-tracker.md`](docs/agents/issue-tracker.md).
+2. **Branch from `main`:** `feat/<topic>`, `fix/<topic>`, `docs/<topic>`. Put the issue number in every commit, `type(scope): summary (#123)`, and `Closes #123` in the PR's "Ticket" field.
 3. **One PR = one ticket, into `main`.** Say in the PR what you tested and what you did not.
 4. **After the merge, deploy from `main`** (see [Deploy](#deploy)), so what is on `main` and what is live stay the same.
-5. Close the ticket in Saung with the PR link.
+5. Check that the merge closed the issue, and leave a closing comment with the PR link and how to verify it.
 
 The full rules, for people and for Claude Code, are in [`CLAUDE.md`](CLAUDE.md).
 

@@ -1,6 +1,6 @@
 ## Ticket
 
-Saung: SAKEM-___ <!-- paste the ticket link; one PR = one ticket -->
+Closes #___ <!-- the issue this PR finishes; one PR = one issue -->
 
 ## What changed and why
 
@@ -14,7 +14,7 @@ Saung: SAKEM-___ <!-- paste the ticket link; one PR = one ticket -->
 
 - [ ] Typecheck is clean and tests pass (if the branch has tests)
 - [ ] `docs/current-state/` updated (if the change is structural)
-- [ ] DB change: migration added; risk and deploy order written in the ticket
+- [ ] DB change: migration added; risk and deploy order written in the issue
 - [ ] Public UI: checked at phone and desktop width
 - [ ] No secrets or personal data in the diff
-- [ ] Commits reference the ticket (`... (SAKEM-NNN)`)
+- [ ] Commits reference the issue (`... (#123)`)
